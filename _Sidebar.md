@@ -1,14 +1,14 @@
   - [Home](../wiki)
 
-  - [Installation](installation.md)
+  - [Installation](installation)
 
-  - [Getting started](getting-started.md)  
+  - [Getting started](getting-started)  
 
-  - [Study types](data-types.md)
+  - [Study types](data-types)
   
-  - [Manage Catalog](manage-catalog.md)
+  - [Manage Catalog](manage-catalog)
 
-  - [Search Catalog](search.md)
+  - [Search Catalog](search-catalog)
   
   - [Index](index.md)
   
