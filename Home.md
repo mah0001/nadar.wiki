@@ -4,4 +4,5 @@ Welcome to the nadar wiki!
 * [Getting started](getting-started)
 * [Data Types](data-types)
 * [Manage catalog](manage-catalog)
+* [Collections](collections)
 * [Search](search-catalog)
