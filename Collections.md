@@ -32,10 +32,10 @@ collection_add(repositoryid, title, short_text, long_text, ...)
 
 #### Example - Create new collection
 
-```
+```R
 
 collection_add(
-    repositoryid = 'demo,
+    repositoryid = 'demo',
     title='Demo collection',
     short_text = 'Mauris nec arcu ac lorem ornare semper',
     long_text = '<p>Mauris nec arcu ac lorem ornare semper. Duis eleifend purus scelerisque, varius justo eu, tempus velit. Vestibulum porta, quam non aliquam commodo, elit ligula finibus risus, eu lobortis felis nunc at mi. Pellentesque pharetra in tortor nec efficitur.</p>',
@@ -66,7 +66,7 @@ collection_update(repositoryid, title, short_text, long_text, ...)
 
 #### Example 1 - Update collection title only
 
-```
+```R
 
 collection_update(
     repositoryid = 'demo,
@@ -78,7 +78,7 @@ collection_update(
 
 #### Example 2 - Update collection title and thumbnail
 
-```
+```R
 
 collection_update(
     repositoryid = 'demo,
@@ -104,7 +104,7 @@ collection_delete(repositoryid)
 
 #### Example - Delete collection
 
-```
+```R
 
 collection_delete(
     repositoryid = 'demo'
@@ -128,7 +128,7 @@ collection_rename(old_idno, new_idno)
 
 #### Example - Rename collection
 
-```
+```r
 
 collection_rename(
     old_idno = 'demo',
@@ -138,3 +138,36 @@ collection_rename(
 ```
 
 
+## Set owner collection and link collections to studies
+
+Use this function to set owner collection for a study and add a study to multiple collections for display
+
+Parameters
+
+- `study_idno`: (REQUIRED) Study IDNo
+- `owner_collection`: Owner collection IDNo
+- `link_collections`: List of collections that should display the study
+- `mode`: (REQUIRED) Update or replace the linked collections. Valid values `update` or `replace`. Default is `update`
+
+
+
+```r
+dataset_attach_collections( 
+  study_idno,
+  owner_collection=NULL,
+  link_collections=list(),
+  mode="update")
+```
+
+
+#### Example 
+
+```R
+
+dataset_attach_collections (
+  study_idno='study-idno-001',
+  owner_collection='demo',
+  link_collections=list('collection1','collection2'),
+  mode="update")
+
+```
