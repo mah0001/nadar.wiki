@@ -8,6 +8,8 @@
   
   - [Manage Catalog](manage-catalog)
 
+  - [Collections](collections)
+
   - [Search Catalog](search-catalog)
   
   - [Index](index.md)
