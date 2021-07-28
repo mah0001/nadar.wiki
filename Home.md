@@ -5,4 +5,5 @@ Welcome to the nadar wiki!
 * [Data Types](data-types)
 * [Manage catalog](manage-catalog)
 * [Collections](collections)
+* [Widgets](widgets)
 * [Search](search-catalog)
