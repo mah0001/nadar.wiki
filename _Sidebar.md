@@ -11,6 +11,8 @@
   - [Collections](collections)
 
   - [Search Catalog](search-catalog)
+
+  - [Widgets](widgets)
   
   - [Index](index.md)
   
