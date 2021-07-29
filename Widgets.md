@@ -276,3 +276,5 @@ print(http_res)
 
 ```
 
+## View all widgets
+To view all widgets in the catalog, see the page http://your-catalog/index.php/widgets
