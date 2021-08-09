@@ -77,7 +77,7 @@ Parameters
 Example: Import External resources (RDF)
 This example uses the popstan study, the RDF file includes the relative paths to the resource files. The `external_resources_import` function will import the descriptions from the RDF and will find the files from the study folder and upload them to the catalog. 
 
-skip_uploads - With the `skip_uploads` param set to `FALSE`, the function will throw warnings/errors if a resource file cannot be found in the  study folder.
+skip_uploads - With the `skip_uploads` param set to `FALSE`, the function will throw warnings/errors if a resource file cannot be found in the study folder.
 
 ```r
 resource_file_path='popstan/ihsn-popstan-mics-2000.rdf'
@@ -115,7 +115,7 @@ resource_file_path='popstan/ihsn-popstan-mics-2000.rdf'
 nadar::external_resources_import(
     dataset_idno="ihsn-popstan-mics-2000",
     rdf_file=resource_file_path,
-    skip_uploads = FALSE,
+    skip_uploads = TRUE,
     overwrite="yes"
   )
 ```
